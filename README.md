@@ -4,8 +4,8 @@
 
 ### A tool-enabled conversational AI application built with LangGraph, Groq, FAISS and Streamlit.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://chatbot-langgraph-wqmbybnnchwatgag8xftaa.streamlit.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github)](https://github.com/sanketdixit18/Chatbot-Langgraph)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://agentic-rag-assistant-lrmryfkc6vrqrxb5rf2eq8.streamlit.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github)](https://github.com/sonisaurabh05/agentic-rag-assistant)
 [![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 
 **Upload documents. Retrieve relevant context. Ask questions. Use tools.**
@@ -22,7 +22,7 @@ Users can upload PDF documents and ask questions about their content. The applic
 
 Alongside document question-answering, the assistant can use tools for web search, arithmetic calculations, and stock quotes. LangGraph orchestrates the assistant and tool execution, while SQLite checkpointing stores conversation state by thread.
 
-**Live application:** [Try Agentic RAG Assistant](https://chatbot-langgraph-wqmbybnnchwatgag8xftaa.streamlit.app/)
+**Live application:** [Try Agentic RAG Assistant](https://agentic-rag-assistant-lrmryfkc6vrqrxb5rf2eq8.streamlit.app/)
 
 ## Key capabilities
 
@@ -129,8 +129,8 @@ The primary application entry point is `app.py`. The main chatbot and agent impl
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/sanketdixit18/Chatbot-Langgraph.git
-cd Chatbot-Langgraph
+git clone https://github.com/sonisaurabh05/agentic-rag-assistant.git
+cd agentic-rag-assistant
 ```
 
 ### 2. Create and activate a virtual environment
@@ -229,7 +229,7 @@ B.Tech Computer Engineering | Data Science & AI Engineering
 
 - **GitHub:** [@sanketdixit18](https://github.com/sanketdixit18)
 - **LinkedIn:** [Sanket Dixit](https://linkedin.com/in/sanket-dixit-85983a243/)
-- **Live Project:** [Agentic RAG Assistant](https://chatbot-langgraph-wqmbybnnchwatgag8xftaa.streamlit.app/)
+- **Live Project:** [Agentic RAG Assistant](https://agentic-rag-assistant-lrmryfkc6vrqrxb5rf2eq8.streamlit.app/)
 
 ---
 
