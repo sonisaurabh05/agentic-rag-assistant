@@ -224,11 +224,9 @@ The application reads Streamlit Secrets before importing the chatbot module, so 
 
 ## Author
 
-**Sanket Dixit**  
-B.Tech Computer Engineering | Data Science & AI Engineering
+**Saurabh Soni**
 
-- **GitHub:** [@sanketdixit18](https://github.com/sanketdixit18)
-- **LinkedIn:** [Sanket Dixit](https://linkedin.com/in/sanket-dixit-85983a243/)
+- **GitHub:** [@sonisaurabh05](https://github.com/sonisaurabh05)
 - **Live Project:** [Agentic RAG Assistant](https://agentic-rag-assistant-lrmryfkc6vrqrxb5rf2eq8.streamlit.app/)
 
 ---
